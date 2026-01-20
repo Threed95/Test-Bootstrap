@@ -1,0 +1,533 @@
+@font-face {
+    font-family: 'BERNIERDISTRESSED';
+    src: url('fonts/BERNIERDISTRESSED-REGULAR.OTF') format('OTF');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'PT Sans';
+    font-size: 18px;
+}
+
+li {
+    font-size: 18px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.title-secondary {
+    font-size: 50px;
+    font-family: 'BERNIERDISTRESSED';
+    text-transform: uppercase;
+    color: rgba(171, 91, 41, 0.792);
+    text-shadow: 2px 0 0 currentColor, -2px 0 0 currentColor, 0 2px 0 currentColor, 0 -2px 0 currentColor, 1px 1px 0 currentColor, -1px -1px 0 currentColor, 1px -1px 0 currentColor, -1px 1px 0 currentColor;
+    margin-bottom: 40px;
+}
+
+@media screen and (max-width: 992px) {
+    .title-secondary {
+        font-size: 40px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .title-secondary {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+}
+
+.social-link {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(178, 131, 222);
+    font-size: 16px;
+    text-align: center;
+}
+
+@media screen and (max-width: 992px) {
+    .social-link {
+        margin-bottom: 10px;
+    }
+}
+
+.nav-item:not(:last-child) {
+    margin-right: 20px;
+}
+
+.nav-item:last-child {
+    margin-right: 100px;
+}
+
+@media screen and (max-width: 1240px) {
+    .nav-item {
+        font-size: 14px;
+    }
+}
+
+.main-page {
+    position: relative;
+    padding: 30px 0 180px;
+    background-image: url(../img/banner-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+@media screen and (max-width: 1240px) {
+    .main-page {
+        background: url(../img/d.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .main-page {
+        padding: 20px 0 240px;
+    }
+}
+
+.title {
+    margin-bottom: 20px;
+    width: 500px;
+    color: rgba(171, 91, 41, 0.792);
+    text-transform: uppercase;
+    font-family: 'BERNIERDISTRESSED';
+    text-shadow: 2px 0 0 currentColor, -2px 0 0 currentColor, 0 2px 0 currentColor, 0 -2px 0 currentColor, 1px 1px 0 currentColor, -1px -1px 0 currentColor, 1px -1px 0 currentColor, -1px 1px 0 currentColor;
+}
+
+@media screen and (max-width: 992px) {
+    .title {
+        font-size: 45px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 36px;
+        width: 350px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .banner-img {
+        align-self: self-start;
+    }
+}
+
+.stretched {
+    letter-spacing: 8.5px;
+}
+
+.main-page-text {
+    margin-bottom: 40px;
+    color: rgba(70, 70, 130, 0.585);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 28px;
+    letter-spacing: 3px;
+    text-shadow: 1px 0 0 currentColor, -1px 0 0 currentColor, 0 1px 0 currentColor, 0 -1px 0 currentColor;
+}
+
+@media screen and (max-width: 992px) {
+    .main-page-text {
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 568px) {
+    .main-page-text {
+        font-size: 20px;
+    }
+}
+
+.main-item {
+    font-size: 20px;
+    color: #000;
+}
+
+li::marker {
+    color: #fd790d;
+    margin-right: 5px;
+}
+
+.btn-about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 60px;
+    width: 270px;
+    height: 50px;
+    font-size: 16px;
+    background: linear-gradient(90deg, rgba(235, 144, 75, 1) 0%, rgba(214, 52, 19, 1) 100%);
+    letter-spacing: 2px;
+}
+
+@media screen and (max-width: 768px) {
+    .btn-about {
+        font-size: 14px;
+        width: 240px;
+    }
+}
+
+@media screen and (max-width: 568px) {
+    .btn-about {
+        margin-bottom: 80px;
+    }
+}
+
+.border-card {
+    border: 3px solid #fd790d;
+    background: url(../img/d.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 100%;
+    font-size: 18px;
+    text-align: center;
+}
+
+.main-cards {
+    position: relative;
+    bottom: -200px;
+}
+
+@media screen and (max-width: 768px) {
+    .main-cards {
+        margin-bottom: 0
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .text-list {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .text-second {
+        font-size: 16px;
+    }
+}
+
+.info {
+    padding: 150px 0 80px;
+}
+
+.info-block {
+    margin-bottom: 60px;
+}
+
+@media screen and (max-width: 576px) {
+    .info-block {
+        margin: 0 auto;
+    }
+}
+
+.card-info {
+    padding: 60px;
+    border-top: 5px solid rgba(171, 91, 41, 0.792);
+    border-left: 5px solid rgba(171, 91, 41, 0.792);
+    border-bottom: 5px solid rgba(171, 91, 41, 0.792);
+    background: url(../img/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 992px) {
+    .card-info {
+        padding: 30px;
+        border: 4px solid rgba(171, 91, 41, 0.792);
+        margin-right: 5px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .card-info {
+        padding: 40px;
+        margin-bottom: 15px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .card-info {
+        padding: 20px;
+        margin: 0 auto 10px;
+    }
+}
+
+.info-text {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+@media screen and (max-width: 992px) {
+    .info-text {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .info-text {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .info-text {
+        font-size: 14px;
+    }
+}
+
+.img-info {
+    border: 5px solid rgba(171, 91, 41, 0.792);
+}
+
+@media screen and (max-width: 768px) {
+    .img-info {
+        margin-bottom: 40px;
+    }
+}
+
+.materials-row {
+    border-bottom: 5px solid rgba(171, 91, 41, 0.792);
+}
+
+@media screen and (max-width: 576px) {
+    .materials-row {
+        border-bottom: none;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .materials-card {
+        margin-bottom: 25px;
+    }
+}
+
+.card-title {
+    font-family: 'BERNIERDISTRESSED';
+    color: rgb(35, 113, 113);
+}
+
+@media screen and (max-width: 992px) {
+    .card-title {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .card-title {
+        font-size: 20px;
+    }
+}
+
+.button {
+    width: 165px;
+    height: 40px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    background: #d4e8f0;
+}
+
+.rate {
+    padding: 140px 0;
+    background: url(../img/bg\ tarif.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+@media screen and (max-width: 1024px) {
+    .rate {
+        background: url(../img/bg.jpg);
+        background-size: cover;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .rate {
+        padding: 80px 10px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .rate {
+        padding: 50px 15px;
+    }
+}
+
+.card-rate {
+    padding: 0;
+}
+
+.header-rate {
+    background: #243c71;
+}
+
+.header-title {
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 800;
+    text-align: center;
+    font-family: 'BERNIERDISTRESSED';
+}
+
+@media screen and (max-width: 576px) {
+    .header-title {
+        font-size: 18px;
+    }
+}
+
+.rate-icon {
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    font-size: 18px;
+    text-align: center;
+    background: yellow;
+}
+
+@media screen and (max-width: 992px) {
+    .rate-item {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .rate-item {
+        font-size: 16px;
+    }
+}
+
+.old-price {
+    font-size: 26px;
+    color: #243c71;
+}
+
+@media screen and (max-width: 768px) {
+    .old-price {
+        font-size: 18px;
+    }
+}
+
+.new-price {
+    font-size: 40px;
+    color: #243c71;
+}
+
+@media screen and (max-width: 768px) {
+    .new-price {
+        font-size: 18px;
+    }
+}
+
+.btn-price {
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 768px) {
+    .btn-price {
+        font-size: 18px;
+    }
+}
+
+.btn-add {
+    font-size: 16px;
+    background: linear-gradient(90deg, rgba(235, 144, 75, 1) 0%, rgba(214, 52, 19, 1) 100%);
+    letter-spacing: 2px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.accordeon {
+    margin-bottom: 80px;
+}
+
+.question {
+    padding: 100px 0 120px;
+}
+
+.question-card {
+    border: 4px solid rgba(171, 91, 41, 0.792);
+    padding: 50px 25px;
+}
+
+.question-card:not(:last-of-type) {
+    margin-bottom: 20px;
+}
+
+.question-text {
+    color: rgba(171, 91, 41, 0.792);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 576px) {
+    .question-text {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .question-text {
+        font-size: 14px;
+    }
+}
+
+.accordeon-answer {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 576px) {
+    .accordeon-answer {
+        font-size: 14px;
+    }
+}
+
+.accordeon-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    transform: rotate(0deg);
+}
+
+.accordeon-icon.rotated {
+    transform: rotate(180deg);
+}
+
+@media screen and (max-width: 992px) {
+    .contacts-text,
+    .mail-link {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contacts-text,
+    .mail-link {
+        font-size: 12px;
+    }
+}
+
+.contacts-block {
+    align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+    .contacts-block {
+        align-items: start;
+    }
+}
